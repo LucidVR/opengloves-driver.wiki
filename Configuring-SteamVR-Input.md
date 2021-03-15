@@ -34,3 +34,7 @@ Alternatively, open [this link](http://127.0.0.1:27062/dashboard/controllerbindi
 
 7. Bind the button and joystick inputs on the left and right.
 ![Button binding](https://cdn.discordapp.com/attachments/790676300552994826/821060279550738482/unknown.png)
+
+Notes:
+* Some games will require a grab + pinch button (the glove firmware can simulate this by closing your hand), while others will just use skeleton input for grabbing.
+* You can use the trigger inputs from the fingers to create your own basic gestures by using "Set Analog Action".
