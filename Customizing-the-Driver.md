@@ -1,5 +1,6 @@
-You will need to customize the driver config to make it work with your hardware. 
-This configuration located in the default.vrsettings file, which is written in JSON syntax.
+Configuring the driver is a necessary requirement to getting the glove to work. This configuration file is located in `lucidgloves/resources/settings/default.vrsettings` and provides configuration options for customising the behaviour of the driver.
+
+You will almost certainly need to configure the serial port the device is configured to be using, but other configuration options are available if needed and the list of available options are below:
 
 Current parameters:
 * `Enable` : whether the driver should be enabled.
