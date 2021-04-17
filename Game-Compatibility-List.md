@@ -9,3 +9,4 @@ Updated as of v0.2
 | Blade and Sorcery | Index Emulation | NONE           |
 | VRChat            | Index Emulation | NONE           |
 | Boneworks         | Index Emulation | NONE           |
+| Custom Unity Demo | Full            | NONE (For now) |
