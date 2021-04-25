@@ -1,3 +1,7 @@
+## Notice: The knuckle driver is selected by default, and it is not required to configure bindings for it.
+### The instructions below are for the lucidglove controller driver, which can be selected by setting `device_driver` to `1`.
+<br>
+
 This driver works by using SteamVR controller inputs (including skeletal input).
 These are configured in the lucidgloves_profile.json file.
 Included in this input configuration is 
