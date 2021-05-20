@@ -64,8 +64,9 @@ Notably:
 * You can configure the offsets of the glove from the controller it is tracking (under `pose_settings`)
 * You can choose whether to emulate knuckle controllers, or use the lucidglove controllers (knuckle emulation is default, and [preffered by most games](https://github.com/LucidVR/opengloves-driver/wiki/Game-Compatibility-List))
 
-## Note to Vive Users!
-Vive wands behave differently to other controllers, and so need to (temporarily) be configured slightly differently, by overriding the ids for what to track
+# Tracking Overrides (REQUIRED FOR VIVE WANDS)
+Vive wands behave differently to other controllers, and so need to (temporarily) be configured slightly differently, by overriding the ids for what to track.
+This is the same process for getting trackers to work with the driver.
 
 * First install the driver and launch SteamVR. You'll notice there are two new controllers which are greyed out
 * In the configuration, set `controller_override` to `true`.
