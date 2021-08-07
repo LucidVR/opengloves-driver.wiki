@@ -1,4 +1,4 @@
-Updated as of v0.2
+Updated as of v0.4
 
 | Game              | Finger tracking | Force Feedback |
 |-------------------|-----------------|----------------|
