@@ -1,4 +1,7 @@
-Configuring the driver is a necessary requirement to getting the glove to work. This configuration file is located in `opengloves/resources/settings/default.vrsettings` and provides configuration options for customising the behaviour of the driver.
+Configuring the driver is a necessary requirement to getting the glove to work with your expected behavior.
+If using the Steam version of the driver, editing the configuration file is no longer necessary as there is a UI for the settings. The same settings still apply. As of driver v0.4, the UI now changes the settings in steamvr.vrsettings instead of default.vrsettings. 
+
+Without the UI, you will need to change the configuration file located in `opengloves/resources/settings/default.vrsettings`.
 
 Below is what the structure of the configuration should look like:
 ```json
