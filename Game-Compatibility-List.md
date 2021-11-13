@@ -8,5 +8,5 @@ Updated as of v0.4
 | The Lab           | Full            | NONE                        |
 | Blade and Sorcery | Index Emulation | NONE                        |
 | VRChat            | Index Emulation (Known bug) | NONE                        |
-| Boneworks         | Index Emulation | NONE                        |
+| Boneworks         | Index Emulation | Full (v0.4, requires mod    |
 | Custom Unity Demo | Full            | Full (v0.4, native)                 |
