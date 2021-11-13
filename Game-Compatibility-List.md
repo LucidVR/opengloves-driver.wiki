@@ -7,6 +7,6 @@ Updated as of v0.4
 | Aperture Hand Lab | Full            | NONE                        |
 | The Lab           | Full            | NONE                        |
 | Blade and Sorcery | Index Emulation | NONE                        |
-| VRChat            | Index Emulation | NONE                        |
+| VRChat            | Index Emulation (Known bug) | NONE                        |
 | Boneworks         | Index Emulation | NONE                        |
 | Custom Unity Demo | Full            | Full (v0.4, native)                 |
