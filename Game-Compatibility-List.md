@@ -3,7 +3,7 @@ Updated as of v0.4
 | Game              | Finger tracking | Force Feedback |
 |-------------------|-----------------|----------------|
 | SteamVR Home      | Index Emulation | NONE                        |
-| Half Life: Alyx   | Full            | Partial (v0.4, requires mod and integration)|
+| Half Life: Alyx   | Full            | Partial (v0.4, requires mod and [integration](https://store.steampowered.com/app/1658630/OpenGloves__HalfLife_Alyx_Force_Feedback_Integration/))|
 | Aperture Hand Lab | Full            | NONE                        |
 | The Lab           | Full            | NONE                        |
 | Blade and Sorcery | Index Emulation | NONE                        |
