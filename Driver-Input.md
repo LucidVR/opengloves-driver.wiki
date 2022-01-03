@@ -1,3 +1,14 @@
+# OpenGloves Input Methods
+OpenGloves provides multiple ways to feed inputs to it:
+* USB Serial
+* Bluetooth Serial
+* Named Pipes
+
+USB Serial and Bluetooth Serial require an external (or emulated) device, and inputs are encoded as a string with a newline as a delimiter.
+
+Input via a Named Pipe uses a struct and input can be fed to it by other local processes on the PC.
+
+## Through An External Device
 The driver uses a string consisting one or more keys (represented as one or more characters) and a value for each key.
 
 The list of keys are specified below, along a description of what they encode for (note quotation marks **are not** included for keys):
@@ -56,17 +67,44 @@ A specific packet does not have to contain all of the keys, and the driver will 
 
 If a key encodes for a boolean value, a **value** does not have to be specified with the key in order to set it to true, but the value will be set to false if the **key** does not appear in the packet.
 
-For example, a packet may look like: `A256B110C0D1023IJ`
+For example, a packet may look like: `A256B110C0D1023IJ\n`
 
-# Finger Input
+A packet should end with a newline character.
+
+## Input via Named Pipe
+Input can be fed to OpenGloves using a pipe with the name: `\\.\pipe\vrapplication\input\v1\<left/right>`.
+
+The struct, as shown, should be sent to OpenGloves for an input update:
+
+```c++
+struct InputData {
+  const std::array<std::array<float, 4>, 5> flexion;
+  const std::array<float, 5> splay;
+  const float joyX;
+  const float joyY;
+  const bool joyButton;
+  const bool trgButton;
+  const bool aButton;
+  const bool bButton;
+  const bool grab;
+  const bool pinch;
+  const bool menu;
+  const bool calibrate;
+};
+```
+
+The `flexion` property is an 5 element array, with each element being a 4 element array.
+
+## Finger Input
 All finger inputs (splay and curl + joint curls) are scalar values. They range from 0 to the max analog value. This value is set in the settings file, or in steamvr.vrsettings when using the UI that ships with the driver on Steam.
 
 For splay, half the max analog value is set as the finger being straight, without any splay, and decreasing towards 0 is splaying the finger to the left. The maximum value is 10 degrees, but can be changed. Please open a PR, or discuss with us if you want to change this.
 
 If a curl of a joint is not specified, the curl for the whole hand is used. If your hardware does not need to utilise mutliple joints, just provide the curl of the whole finger, using the single character keys (A,B,C,D,E), and all joints will be updated.
 
-`<finger> joint 0` encodes for the bend at the metacarpophalangeal joint  
-`<finger> joint 1` encodes for the bend at the proximal interphalangeal joint  
-`<finger> joint 2` encodes for the bend at the distal interphalangeal joint  
+`<finger> joint 0` encodes for the carpometacarpal joint (this is typically only used by the thumb)
+`<finger> joint 1` encodes for the bend at the metacarpophalangeal joint  
+`<finger> joint 2` encodes for the bend at the proximal interphalangeal joint  
+`<finger> joint 3` encodes for the bend at the distal interphalangeal joint  
 
-![Joint image](https://cdn.shopify.com/s/files/1/0011/7958/2517/files/finger-joint-pain-anatomy-diagram.jpg?v=1528750590)
+![Joint image](https://www.researchgate.net/profile/Julia-Borras/publication/257045252/figure/fig1/AS:392572972355584@1470608098060/Joints-of-the-right-hand-dorsal-view-Note-that-the-terms-trapeziometacarpal-TM-joint_Q640.jpg)
