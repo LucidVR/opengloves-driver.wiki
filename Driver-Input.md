@@ -50,6 +50,7 @@ The list of keys are specified below, along a description of what they encode fo
 
     "O" calibration button - boolean
 
+Brackets around the keys are required if the key contains multiple characters.
 
 A specific packet does not have to contain all of the keys, and the driver will only update **scalar** inputs for keys that appear in the packet (more on boolean inputs below).
 
@@ -57,7 +58,7 @@ If a key encodes for a boolean value, a **value** does not have to be specified 
 
 For example, a packet may look like: `A256B110C0D1023IJ`
 
-# Finger data
+# Finger Input
 All finger inputs (splay and curl + joint curls) are scalar values. They range from 0 to the max analog value. This value is set in the settings file, or in steamvr.vrsettings when using the UI that ships with the driver on Steam.
 
 For splay, half the max analog value is set as the finger being straight, without any splay, and decreasing towards 0 is splaying the finger to the left. The maximum value is 10 degrees, but can be changed. Please open a PR, or discuss with us if you want to change this.
