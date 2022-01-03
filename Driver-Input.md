@@ -1,0 +1,1 @@
+The driver uses a string consisting one or more keys (represented as one or more characters) and a value for each key.
