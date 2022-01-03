@@ -11,3 +11,4 @@ Games that require `Knuckles Emulation` and do not support Force Feedback are no
 | Boneworks         | Knuckles Emulation | Full (v0.4, requires [mod](https://github.com/LucidVR/opengloves-boneworks-mod/releases/tag/Release))   |
 | Aperture Hand Lab | Full            | NONE                        |
 | The Lab           | Full            | NONE                        |
+| Vail VR           | Full            | NONE                        |
