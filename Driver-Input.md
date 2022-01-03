@@ -95,7 +95,7 @@ struct InputData {
 
 The `flexion` property is an 5 element array, with each element being a 4 element array. The 5 fingers have 4 joints that can be set.
 
-## Finger Input
+## Finger Inputs
 All finger inputs (splay and curl + joint curls) are scalar values. They range from 0 to the max analog value. This value is set in the settings file, or in steamvr.vrsettings when using the UI that ships with the driver on Steam.
 
 For splay, half the max analog value is set as the finger being straight, without any splay, and decreasing towards 0 is splaying the finger to the left. The maximum value is 10 degrees, but can be changed. Please open a PR, or discuss with us if you want to change this.
