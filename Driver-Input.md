@@ -93,7 +93,7 @@ struct InputData {
 };
 ```
 
-The `flexion` property is an 5 element array, with each element being a 4 element array.
+The `flexion` property is an 5 element array, with each element being a 4 element array. The 5 fingers have 4 joints that can be set.
 
 ## Finger Input
 All finger inputs (splay and curl + joint curls) are scalar values. They range from 0 to the max analog value. This value is set in the settings file, or in steamvr.vrsettings when using the UI that ships with the driver on Steam.
@@ -105,6 +105,6 @@ If a curl of a joint is not specified, the curl for the whole hand is used. If y
 `<finger> joint 0` encodes for the carpometacarpal joint (this is typically only used by the thumb)
 `<finger> joint 1` encodes for the bend at the metacarpophalangeal joint  
 `<finger> joint 2` encodes for the bend at the proximal interphalangeal joint  
-`<finger> joint 3` encodes for the bend at the distal interphalangeal joint  
+`<finger> joint 3` encodes for the bend at the distal interphalangeal joint (not used for thumb, but present to keep parity with other fingers)  
 
 ![Joint image](https://www.researchgate.net/profile/Julia-Borras/publication/257045252/figure/fig1/AS:392572972355584@1470608098060/Joints-of-the-right-hand-dorsal-view-Note-that-the-terms-trapeziometacarpal-TM-joint_Q640.jpg)
