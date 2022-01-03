@@ -22,7 +22,6 @@ The list of keys are specified below, along a description of what they encode fo
     "(AAA)" thumb joint 0 - scalar
     "(AAB)" thumb joint 1 - scalar
     "(AAC)" thumb joint 2 - scalar
-    "(AAD)" thumb joint 3 - scalar
     "(BAA)" index joint 0 - scalar
     "(BAB)" index joint 1 - scalar
     "(BAC)" index joint 2 - scalar
@@ -105,6 +104,6 @@ If a curl of a joint is not specified, the curl for the whole hand is used. If y
 `<finger> joint 0` encodes for the carpometacarpal joint (this is typically only used by the thumb)
 `<finger> joint 1` encodes for the bend at the metacarpophalangeal joint  
 `<finger> joint 2` encodes for the bend at the proximal interphalangeal joint  
-`<finger> joint 3` encodes for the bend at the distal interphalangeal joint (not used for thumb, but present to keep parity with other fingers)  
+`<finger> joint 3` encodes for the bend at the distal interphalangeal joint (not present on thumb)  
 
 ![Joint image](https://www.researchgate.net/profile/Julia-Borras/publication/257045252/figure/fig1/AS:392572972355584@1470608098060/Joints-of-the-right-hand-dorsal-view-Note-that-the-terms-trapeziometacarpal-TM-joint_Q640.jpg)
