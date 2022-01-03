@@ -101,7 +101,7 @@ For splay, half the max analog value is set as the finger being straight, withou
 
 If a curl of a joint is not specified, the curl for the whole hand is used. If your hardware does not need to utilise mutliple joints, just provide the curl of the whole finger, using the single character keys (A,B,C,D,E), and all joints will be updated.
 
-`<finger> joint 0` encodes for the carpometacarpal joint (this is typically only used by the thumb)
+`<finger> joint 0` encodes for the carpometacarpal joint (this is typically only used by the thumb). It should most likely be left blank for any other finger.  
 `<finger> joint 1` encodes for the bend at the metacarpophalangeal joint  
 `<finger> joint 2` encodes for the bend at the proximal interphalangeal joint  
 `<finger> joint 3` encodes for the bend at the distal interphalangeal joint (not present on thumb)  
