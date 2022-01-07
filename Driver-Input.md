@@ -71,7 +71,7 @@ For example, a packet may look like: `A256B110C0D1023IJ\n`
 A packet should end with a newline character.
 
 ## Input via Named Pipe
-Input can be fed to OpenGloves using a pipe with the name: `\\.\pipe\vrapplication\input\v1\<left/right>`.
+Input can be fed to OpenGloves using a pipe with the name: `\\.\pipe\vrapplication\input\glove\v1\<left/right>`.
 
 The struct, as shown, should be sent to OpenGloves for an input update:
 
