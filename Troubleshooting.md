@@ -33,5 +33,13 @@ If you don't want to install the driver on Steam:
    2. Keep it true for if you have `USING_FORCE_FEEDBACK` set to true.
 4. Else, Contact us on the [Discord Server](https://discord.gg/lucidvr)
 
+# Steam VR launches, but it looks really bad and jittery.
+1. Make sure you have a supported CPU and GPU for VR. Oculus hardware requirements (https://support.oculus.com/articles/headsets-and-accessories/oculus-link/oculus-link-compatibility/)
+2. Alternatively you could try lowering for resolution in the SteamVR settings.
+3. If your are using the oculus AirLink try switching to a USB cable.
+
+# My fingers are not calibrated 
+1. if you have an ESP32, put your hand on a flat surface and press the BOOT button. This automatically calibrates your fingers. 
+
 # SteamVR Crashes!
 1. Sorry about that, send us a message with the contents of this file: `C:\Program Files (x86)\Steam\logs\vrserver.txt` on the [Discord Server](https://discord.gg/lucidvr)
