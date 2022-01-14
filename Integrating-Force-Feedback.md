@@ -1,7 +1,9 @@
 Force Feedback can be sent to the driver via a Named Pipe.
 The pipe is active and ready to receive inputs for the duration of SteamVR being active.
 
-Whenever the application wishes to update Force Feedback for the glove, it should send a message to this pipe: `\\.\pipe\vrapplication\ffb\curl\<left/right>`, where what is sent should be a struct containing these members, in this order:
+Whenever the application wishes to update Force Feedback for the glove, it should send a message to this pipe:  
+ `\\.\pipe\vrapplication\ffb\curl\<left/right>`  
+where what is sent should be a struct containing these members, in this order:
 
 ```c++
 struct VRFFBData {
