@@ -1,4 +1,4 @@
-If you have a public SteamVR game that you would like to integrate with the gloves, reach out to
+If you have a public SteamVR game and want help integrating force feedback, reach out to
 Lucas (`LucidVR#0001`) or Dan (`danwillm#8254`) on [Discord](https://discord.gg/lucidvr).
 
 Force Feedback can be sent to the driver via a Named Pipe.
