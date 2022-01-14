@@ -1,0 +1,1 @@
+Force Feedback can be sent to the driver via a Named Pipe.
