@@ -12,6 +12,7 @@ Games that require `Knuckles Emulation` and do not support Force Feedback are no
 | Aperture Hand Lab | Full flex and splay            | NONE                        |
 | The Lab           | Full flex and splay            | NONE                        |
 | Vail VR           | Full flex and splay            | NONE                        |
+| NeosVR           | Full flex and splay            | NONE                        |
 | VRChat            | K.E (Kinda broken)*| NONE                        |
 
 *While the finger tracking works as expected, VRChat will use your physical controllers for full body tracking, breaking your player model because suddenly your hip will appear where one of your hands are. Apparently it is possible to work around this by only turning on the controllers after FTB is active or disabling FBT altogether. This is a problem due to VRChat ignoring tracker roles and our attempts to circumvent it software side have failed. Go bug them if this annoys you.
