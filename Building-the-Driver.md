@@ -1,1 +1,1 @@
-This page has moved to [BUILDING.md](https://github.com/LucidVR/opengloves-driver/blob/develop/BUILDING.md)
+This page has moved to [BUILDING.md](https://github.com/LucidVR/opengloves-driver/blob/develop/docs/BUILDING.md)
