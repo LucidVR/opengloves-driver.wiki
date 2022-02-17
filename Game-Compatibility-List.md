@@ -1,14 +1,13 @@
-Updated as of v0.4
+### NB. This list is not exhaustive!
+Games that **are not** listed here **will almost certainly work fine** with splay and flex, if they support the index controller finger tracking.
 
-### This list is not exhaustive!
-
-Games that require `Knuckles Emulation` and do not support Force Feedback are not listed here - OpenGloves should be compatible with any of these games (VRChat being a notable exception). Though, if you encounter problems with any of these games, please contact us on our discord server.
+All games that support Force Feedback are listed here. If it is not on this list, it **does not** support Force Feedback.
 
 | Game              | Finger tracking | Force Feedback |
 |-------------------|-----------------|----------------|
-| Half Life: Alyx   | Full flex and splay (just flex in menu)            | Partial (v0.4, requires [mod](https://github.com/LucidVR/opengloves-half-life-alyx-scripts) and [integration](https://store.steampowered.com/app/1658630/OpenGloves__HalfLife_Alyx_Force_Feedback_Integration/))|
+| Half Life: Alyx   | Full flex and splay (just flex in menu) | Partial (v0.4, requires [mod](https://github.com/LucidVR/opengloves-half-life-alyx-scripts) and [integration](https://store.steampowered.com/app/1658630/OpenGloves__HalfLife_Alyx_Force_Feedback_Integration/))|
 | Custom Unity Demo | Full flex and splay            | Full (v0.4, native)                 |
-| Boneworks         | Knuckles Emulation | Full (v0.4, requires [mod](https://github.com/LucidVR/opengloves-boneworks-mod/releases/tag/Release))   |
+| Boneworks         | Knuckles Emulation | Full (v0.4, requires [mod](https://github.com/LucidVR/opengloves-boneworks-mod/releases/tag/Release))  |
 | Aperture Hand Lab | Full flex and splay            | NONE                        |
 | The Lab           | Full flex and splay            | NONE                        |
 | Vail VR           | Full flex and splay            | NONE                        |
