@@ -12,9 +12,11 @@ All games that support Force Feedback are listed here. If it is not on this list
 | The Lab           | Full flex and splay            | NONE                        |
 | Vail VR           | Full flex and splay            | NONE                        |
 | NeosVR           | Full flex and splay            | NONE                        |
-| VRChat            | K.E (Kinda broken)*| NONE                        |
+| VRChat            | Knuckles Emulation* | NONE                        |
 
-*While the finger tracking works as expected, VRChat will use your physical controllers for full body tracking, breaking your player model because suddenly your hip will appear where one of your hands are. Apparently it is possible to work around this by only turning on the controllers after FTB is active or disabling FBT altogether. This is a problem due to VRChat ignoring tracker roles and our attempts to circumvent it software side have failed. Go bug them if this annoys you.
+* While finger tracking works fine in VRChat, it might attempt to use your physical as full body trackers.
+**If you DO NOT have full body tracking**: Disable full body tracking in VRChat.
+**If you DO have full body tracking**: Make sure that you trackers are closer than your controllers to the points on the body you are tracking, VRChat will use the trackers closest to the fbt points as references for that point.
 
 ## Making your own applications/mods compatible
 
