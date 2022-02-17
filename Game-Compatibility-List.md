@@ -1,4 +1,4 @@
-### NB. This list is not exhaustive!
+### This list is not exhaustive!
 Games that **are not** listed here **will almost certainly work fine** with splay and flex, if they support the index controller finger tracking.
 
 All games that support Force Feedback are listed here. If it is not on this list, it **does not** support Force Feedback.
