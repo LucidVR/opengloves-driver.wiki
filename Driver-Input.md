@@ -111,7 +111,7 @@ struct InputData {
 };
 ```
 
-The `flexion` property is an 5 element array, with each element being a 4 element array. The 5 fingers have 4 joints that can be set.
+The `flexion` property is an 5 element array, with each element being a 4 element array. The 5 fingers have 4 joints that can be set. Note that the last joint of the thumb is not used, but remains there for parity with other fingers, but all others are used.
 
 ## Finger Inputs
 All finger inputs (splay and curl + joint curls) are scalar values. They range from 0 to the max analog value. This value is set in the settings file, or in steamvr.vrsettings when using the UI that ships with the driver on Steam.
