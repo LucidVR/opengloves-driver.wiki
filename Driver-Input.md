@@ -71,11 +71,12 @@ For example, a packet may look like: `A256B110C0D1023IJ\n`
 A packet should end with a newline character.
 
 ## Input via Named Pipe
-Input can be fed to OpenGloves using a pipe with the name: `\\.\pipe\vrapplication\input\glove\v1\<left/right>`.
+Input can be fed to OpenGloves using a pipe with the name: `\\.\pipe\vrapplication\input\glove\<version>\<left/right>`.
 
-The struct, as shown, should be sent to OpenGloves for an input update:
+Named pipes are versioned. You can see the structs corresponding to each version below. Each struct version will remain the constant.
 
 ```c++
+// "\\.\pipe\vrapplication\input\glove\v1\<left/right>"
 struct InputData {
   const std::array<std::array<float, 4>, 5> flexion;
   const std::array<float, 5> splay;
@@ -89,6 +90,24 @@ struct InputData {
   const bool pinch;
   const bool menu;
   const bool calibrate;
+};
+
+// "\\.\pipe\vrapplication\input\glove\v2\<left/right>"
+struct InputData {
+  const std::array<std::array<float, 4>, 5> flexion;
+  const std::array<float, 5> splay;
+  const float joyX;
+  const float joyY;
+  const bool joyButton;
+  const bool trgButton;
+  const bool aButton;
+  const bool bButton;
+  const bool grab;
+  const bool pinch;
+  const bool menu;
+  const bool calibrate;
+
+  const float trgValue;
 };
 ```
 
