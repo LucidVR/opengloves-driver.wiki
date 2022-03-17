@@ -10,10 +10,10 @@ where what is sent should be a struct containing these members, in this order:
 
 ```c++
 struct VRFFBData {
-  short thumbCurl;
-  short indexCurl;
-  short middleCurl;
-  short ringCurl;
-  short pinkyCurl;
+  int16_t thumbCurl;
+  int16_t indexCurl;
+  int16_t middleCurl;
+  int16_t ringCurl;
+  int16_t pinkyCurl;
 };
 ```
