@@ -127,6 +127,8 @@ If a curl of a joint is not specified, the curl for the whole hand is used. If y
 
 When using named pipes, these joints are ordered 0-3 as the indices of the array inside the specific cell of a finger (thumb->pinky)
 
+![Joint image](https://www.researchgate.net/profile/Julia-Borras/publication/257045252/figure/fig1/AS:392572972355584@1470608098060/Joints-of-the-right-hand-dorsal-view-Note-that-the-terms-trapeziometacarpal-TM-joint_Q640.jpg)
+
 # Driver Outputs
 The driver will send these any (or none) of these keys back when it has received an input:
 
@@ -140,5 +142,3 @@ The driver will send these any (or none) of these keys back when it has received
     "H" - Amplitude of haptic vibration. Decimal
 
 Refer here for more info on haptic vibrations: https://github.com/danwillm/openvr/tree/sample-driver-improvements/samples/driver_sample#haptic-event
-
-![Joint image](https://www.researchgate.net/profile/Julia-Borras/publication/257045252/figure/fig1/AS:392572972355584@1470608098060/Joints-of-the-right-hand-dorsal-view-Note-that-the-terms-trapeziometacarpal-TM-joint_Q640.jpg)
