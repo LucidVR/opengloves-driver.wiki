@@ -131,7 +131,14 @@ When using named pipes, these joints are ordered 0-3 as the indices of the array
 The driver will send these any (or none) of these keys back when it has received an input:
 
     "A" - Thumb force feedback. Integer from 0-1000
-    "A" - Thumb force feedback. Integer from 0-1000
-    "A" - Thumb force feedback. Integer from 0-1000
+    "B" - Index force feedback. Integer from 0-1000
+    "C" - Middle force feedback. Integer from 0-1000
+    "D" - Ring force feedback. Integer from 0-1000
+    "E" - Pinky force feedback. Integer from 0-1000
+    "F" - Frequency of haptic vibration. Decimal
+    "G" - Duration of haptic vibration. Decimal
+    "H" - Amplitude of haptic vibration. Decimal
+
+Refer here for more info on haptic vibrations: https://github.com/danwillm/openvr/tree/sample-driver-improvements/samples/driver_sample#haptic-event
 
 ![Joint image](https://www.researchgate.net/profile/Julia-Borras/publication/257045252/figure/fig1/AS:392572972355584@1470608098060/Joints-of-the-right-hand-dorsal-view-Note-that-the-terms-trapeziometacarpal-TM-joint_Q640.jpg)
