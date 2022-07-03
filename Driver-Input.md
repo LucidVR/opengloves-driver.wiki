@@ -60,6 +60,8 @@ The list of keys are specified below, along a description of what they encode fo
 
     "O" calibration button - boolean
 
+    "P" trigger value - scalar
+
 Brackets around the keys are required if the key contains multiple characters.
 
 A specific packet does not have to contain all of the keys, and the driver will only update **scalar** inputs for keys that appear in the packet (more on boolean inputs below).
