@@ -13,6 +13,7 @@ All games that support Force Feedback are listed here. If it is not on this list
 | Vail VR           | Full flex and splay            | NONE                        |
 | NeosVR           | Full flex and splay            | NONE                        |
 | VRChat            | Knuckles Emulation* | NONE                        |
+| Blade And Sorcery           | Knuckles Emulation | NONE                        |
 
 * While finger tracking works fine in VRChat, it might attempt to use your physical as full body trackers.
 **If you DO NOT have full body tracking**: Disable full body tracking in VRChat.
