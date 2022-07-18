@@ -11,6 +11,7 @@ All games that support Force Feedback are listed here. If it is not on this list
 | Aperture Hand Lab | Full flex and splay            | NONE                        |
 | The Lab           | Full flex and splay            | NONE                        |
 | Vail VR           | Full flex and splay            | NONE                        |
+| Pavlov VR         | Full flex                      | NONE                        |
 | NeosVR           | Full flex and splay            | NONE                        |
 | VRChat            | Knuckles Emulation* | NONE                        |
 | Blade And Sorcery           | Knuckles Emulation | NONE                        |
