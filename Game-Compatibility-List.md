@@ -5,14 +5,14 @@ All games that support Force Feedback are listed here. If it is not on this list
 
 | Game              | Finger tracking | Force Feedback |
 |-------------------|-----------------|----------------|
-| Half Life: Alyx   | Full flex and splay (just flex in menu) | Partial (v0.4, requires [mod](https://github.com/LucidVR/opengloves-half-life-alyx-scripts) and [integration](https://store.steampowered.com/app/1658630/OpenGloves__HalfLife_Alyx_Force_Feedback_Integration/))|
-| Custom Unity Demo | Full flex and splay            | Full (v0.4, native)                 |
-| Boneworks         | Knuckles Emulation | Full (v0.4, requires [mod](https://github.com/LucidVR/opengloves-boneworks-mod/releases/tag/Release))  |
+| Custom Unity Demo | Full flex and splay            | Full (native)                 |
+| Half Life: Alyx   | Full flex and splay (just flex in menu) | Partial (requires [mod](https://github.com/LucidVR/opengloves-half-life-alyx-scripts) and [integration](https://store.steampowered.com/app/1658630/OpenGloves__HalfLife_Alyx_Force_Feedback_Integration/))|
+| Boneworks         | Knuckles Emulation | Full (requires [mod](https://github.com/LucidVR/opengloves-boneworks-mod/releases/tag/Release))  |
+| NeosVR           | Full flex and splay            | Partial (Requies [mod [WIP]](https://github.com/dfgHiatus/LucidVR-Neos))|
 | Aperture Hand Lab | Full flex and splay            | NONE                        |
 | The Lab           | Full flex and splay            | NONE                        |
 | Vail VR           | Full flex and splay            | NONE                        |
 | Pavlov VR         | Full flex                      | NONE                        |
-| NeosVR           | Full flex and splay            | NONE                        |
 | VRChat            | Knuckles Emulation* | NONE                        |
 | Blade And Sorcery           | Knuckles Emulation | NONE                        |
 
