@@ -2,7 +2,7 @@ If you have a public SteamVR game and want help integrating force feedback, reac
 Lucas (`LucidVR#0001`) or Dan (`danwillm#8254`) on [Discord](https://discord.gg/lucidvr).
 
 Force Feedback can be sent to the driver via a Named Pipe.
-The pipe is active and ready to receive inputs for the duration of SteamVR being active.
+The pipe is active and ready to receive inputs for the duration of SteamVR (with the driver enabled) being active.
 
 Whenever the application wishes to update Force Feedback for the glove, it should send a message to this pipe:  
  `\\.\pipe\vrapplication\ffb\curl\<left/right>`  
@@ -17,3 +17,5 @@ struct VRFFBData {
   int16_t pinkyCurl;
 };
 ```
+
+The values should range from 0-1000. 1000 represents force feedback that fully restricts a user's hand (making them unable to curl their finger at all) and 0 represents force feedback that doesn't restrict the hand at all (making them able ot curl their finger fully).
