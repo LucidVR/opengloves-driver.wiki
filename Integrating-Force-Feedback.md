@@ -18,4 +18,4 @@ struct VRFFBData {
 };
 ```
 
-The values should range from 0-1000. 1000 represents force feedback that fully restricts a user's hand (making them unable to curl their finger at all) and 0 represents force feedback that doesn't restrict the hand at all (making them able ot curl their finger fully).
+The values should range from 0-1000. 1000 represents force feedback that fully restricts a user's hand (making them unable to curl their finger at all) and 0 represents force feedback that doesn't restrict the hand at all (making them able to curl their finger fully).
