@@ -143,4 +143,4 @@ The driver will send these any (or none) of these keys back when it has received
     "G" - Duration of haptic vibration. Decimal
     "H" - Amplitude of haptic vibration. Decimal
 
-Refer here for more info on haptic vibrations: https://github.com/danwillm/openvr/tree/sample-driver-improvements/samples/driver_sample#haptic-event
+Refer here for more info on haptic vibrations: https://github.com/ValveSoftware/openvr/blob/master/samples/drivers/drivers/simplecontroller/src/controller_device_driver.cpp#L255
