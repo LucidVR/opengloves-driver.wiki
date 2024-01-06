@@ -126,8 +126,14 @@ If a curl of a joint is not specified, the curl for the whole hand is used. If y
 `<finger> joint 1` encodes for the bend at the metacarpophalangeal joint  
 `<finger> joint 2` encodes for the bend at the proximal interphalangeal joint  
 `<finger> joint 3` encodes for the bend at the distal interphalangeal joint (not present on thumb)  
-
+#Named Pipes
 When using named pipes, these joints are ordered 0-3 as the indices of the array inside the specific cell of a finger (thumb->pinky)
+Ensure you fill each finger joint with data, and that data is a float of 0-1. Use a normalization formula to adjust your hardware tracking.
+When Reading from the pipe, set your pipe to NON BLOCKING with the following code in C++ or a similar function for any other language.
+```c++
+DWORD mode = PIPE_READMODE_BYTE | PIPE_NOWAIT;
+                BOOL success = SetNamedPipeHandleState(m_ogPipe, &mode, NULL, NULL);
+```
 
 ![Joint image](https://www.researchgate.net/profile/Julia-Borras/publication/257045252/figure/fig1/AS:392572972355584@1470608098060/Joints-of-the-right-hand-dorsal-view-Note-that-the-terms-trapeziometacarpal-TM-joint_Q640.jpg)
 
