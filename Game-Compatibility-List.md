@@ -16,7 +16,7 @@ All games that support Force Feedback are listed here. If it is not on this list
 | VRChat            | Knuckles Emulation* | NONE                        |
 | Blade And Sorcery           | Knuckles Emulation | NONE                        |
 
-* While finger tracking works fine in VRChat, it might attempt to use your physical as full body trackers.
+\* While finger tracking works fine in VRChat, it might attempt to use your physical controllers as full body trackers.
 **If you DO NOT have full body tracking**: Disable full body tracking in VRChat.
 **If you DO have full body tracking**: Make sure that you trackers are closer than your controllers to the points on the body you are tracking, VRChat will use the trackers closest to the fbt points as references for that point.
 
